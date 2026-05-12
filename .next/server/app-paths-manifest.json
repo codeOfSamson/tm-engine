@@ -1,4 +1,5 @@
 {
-  "/api/tm/search/route": "app/api/tm/search/route.js",
+  "/api/glossary/[id]/route": "app/api/glossary/[id]/route.js",
+  "/api/glossary/route": "app/api/glossary/route.js",
   "/page": "app/page.js"
 }
